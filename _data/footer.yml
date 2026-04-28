@@ -11,6 +11,9 @@
   - name: PostgresCompare
     link: https://www.postgrescompare.com
     new_window: true
+  - name: MySQLCompare
+    link: https://www.mysqlcompare.app
+    new_window: true
   - name: SnowflakeCompare
     link: https://www.snowflakecompare.com
     new_window: true
