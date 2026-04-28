@@ -8,7 +8,7 @@ url: "https://www.sqlservercompare.com"
 description: "SQL Server schema comparison tool. Find every difference, generate deployment scripts, and track schema changes. Runs 100% locally."
 author:
   name: SQLServerCompare
-  email: neil@postgrescompare.com
+  email: neil@sqlservercompare.com
 
 # -----
 # Build
